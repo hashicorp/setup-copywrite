@@ -3,6 +3,9 @@ name: "GitHub Action: Unit Test"
 on:
   push:
 
+permissions:
+  contents: read
+
 jobs:
   unit:
     runs-on: ubuntu-latest

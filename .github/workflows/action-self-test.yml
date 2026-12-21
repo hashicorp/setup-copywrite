@@ -3,6 +3,9 @@ name: "GitHub Action: Self-Test"
 on:
   push:
 
+permissions:
+  contents: read
+
 env:
   PRODUCT_VERSION: "0.18.0"
 
